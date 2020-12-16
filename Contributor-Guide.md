@@ -7,4 +7,5 @@ This application is written modularly (packages by feature), and the code is sep
 ### Moor embedded database
 
 [Explanation of Database Table Structure](https://github.com/cervonwong/sona-flutter/wiki/Explanation-of-Database-Table-Structure)
+
 [Explanation of Material Entity Relationships](https://github.com/cervonwong/sona-flutter/wiki/Explanation-of-Material-Entity-Relationships)
