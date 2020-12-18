@@ -10,6 +10,6 @@ Looking to enhance your memory? You are welcome to look at the installation guid
 
 ## Contributing 🤝
 
-If you intend to contribute to Sona, welcome! You are encouraged to start with our contributor guide, which helps onboard new contributors. It points to the most relevant pages on this wiki.
+If you intend to contribute to Sona, welcome! You are encouraged to start with our [contributor guide](https://github.com/cervonwong/sona-flutter/wiki/Contributor-Guide), which helps onboard new contributors. It points to the most relevant pages on this wiki.
 
 ## Other notable links 🔗
