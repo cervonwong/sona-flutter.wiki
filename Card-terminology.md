@@ -30,3 +30,20 @@ Cards that will not be able to be reviewed and will not be due on that day. Susp
 
 - **Starred cards**  
 Cards that are marked with a star. When reviewing, you will be able to see if a card is starred. You can also search for starred cards easily. Starring cards is useful when you want to take some action on the card at a later date, such as looking up a word when you get home.
+
+#### Familiarity
+
+- **Unseen cards**  
+Cards that have never been reviewed before and is not due for review that day. 
+
+- **New cards**  
+Cards that have been reviewed for the first time.
+
+- **Learning cards**  
+Cards that have been reviewed a few times.
+
+- **Revising cards**  
+Cards that have been reviewed many times.
+
+- **Mastered cards**  
+Cards that have been committed to long-term memory. Mastered cards will no longer be due for review unless reset manually. When your cards are mastered, it means that it is unlikely for you to forget this card. *Good job!*
