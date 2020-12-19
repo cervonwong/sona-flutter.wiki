@@ -17,6 +17,9 @@ So, `Reviewed cards + Unreviewed cards = Due cards`
 - **Overdue cards**  
 Cards that are due the before that day but have not been reviewed. Overdue cards are considered as part of due cards. However, overdue cards are given more priority in reviews and Sona's AI will take the overdue period into account when scheduling cards. Having overdue cards is not undesired and not inherently bad. If you take a break from Sona on one day, you will have overdue cards the next day. It is normal for you to have overdue cards.
 
+- **Unscheduled cards**
+Cards that have never been reviewed before and are not due for review that day.
+
 #### Actions
 
 - **Linked cards**  
@@ -34,7 +37,7 @@ Cards that are marked with a star. When reviewing, you will be able to see if a 
 #### Familiarity
 
 - **Unseen cards**  
-Cards that have never been reviewed before and is not due for review that day. 
+Cards that have never been reviewed before. This is similar to unscheduled cards, except that unscheduled cards are not scheduled on the current day. Unseen cards can be scheduled on the current day.
 
 - **New cards**  
 Cards that have been reviewed for the first time.
