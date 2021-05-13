@@ -6,10 +6,6 @@ This wiki is the primary source of documentation for
 
 ## Installation 💡
 
-Looking to enhance your memory? You are welcome to look at the installation guide.
-
-## Contributing 🤝
-
-If you intend to contribute to Sona, welcome! You are encouraged to start with our [contributor guide](https://github.com/cervonwong/sona-flutter/wiki/Contributor-Guide), which helps onboard new contributors. It points to the most relevant pages on this wiki.
+View our installation guide to get started.
 
 ## Other notable links 🔗
